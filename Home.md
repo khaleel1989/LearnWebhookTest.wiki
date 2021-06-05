@@ -1,1 +1,1 @@
-This is khaleel wiki
+This is khaleel wiki and testing the azure function
